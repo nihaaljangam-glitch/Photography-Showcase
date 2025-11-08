@@ -11,6 +11,12 @@ body{
    position: sticky;
    top: 0;
 }
+.landing-page{
+    font-family: 'Arial, sans-serif';
+    text-align: center;
+    padding: 50px;
+   background:linear-gradient(to right,#FFFFFF ,#2563EB ,#10B981 );
+}
 .explore-button{
     background-color: blue;
     color: white;
