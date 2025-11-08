@@ -1,8 +1,15 @@
+body{
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
 .landing-page{
     font-family: 'Arial, sans-serif';
     text-align: center;
-    padding: 50px;
+    padding: 10px;
    background:linear-gradient(to right,#FFFFFF ,#2563EB ,#10B981 );
+   position: sticky;
+   top: 0;
 }
 .explore-button{
     background-color: blue;
